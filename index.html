@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LÍNEA DEL TIEMPO IOS</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    background:#cfcfcf;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+h1{
+    margin-top:40px;
+    font-size:60px;
+    color:#5b2be0;
+    letter-spacing:3px;
+}
+
+.contenedor{
+    position:relative;
+    display:inline-block;
+    margin-top:40px;
+}
+
+.contenedor img{
+    width:800px;
+    max-width:90vw;
+    display:block;
+}
+
+.punto{
+    position:absolute;
+    width:22px;
+    height:22px;
+    border-radius:50%;
+    background:linear-gradient(45deg,#7b2ff7,#00c6ff);
+    border:3px solid white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.punto:hover{
+    transform:scale(1.2);
+    box-shadow:0 0 15px rgba(123,47,247,0.8);
+}
+
+#info{
+    width:80%;
+    max-width:950px;
+    margin:40px auto;
+    padding:25px;
+    border-radius:20px;
+    min-height:120px;
+    background:linear-gradient(135deg,#7b2ff7,#4a00e0);
+    color:white;
+    font-size:16px;
+    line-height:1.6;
+}
+</style>
+</head>
+<body>
+
+<h1>IOS</h1>
+
+<div class="contenedor">
+    <img src="IMAGENES/image.png" alt="Linea del tiempo iOS">
+
+    <div class="punto" style="top:58%; left:12%;" onclick="mostrar('iOS 15 trajo mejoras importantes en FaceTime como SharePlay, un rediseño en las notificaciones y los modos de concentración que ayudan a evitar distracciones. Tambien mejoró el reconocimiento de texto en imagenes y optimizó el rendimiento general del sistema. Hardware requerido: iPhone 6s o superior, chip A9 minimo y al menos 2 GB de RAM para que funcione de manera estable.')"></div>
+
+<div class="punto" style="top:58%; left:30%;" onclick="mostrar('iOS 16 permitió personalizar completamente la pantalla de bloqueo, agregar widgets y editar mensajes enviados en iMessage. Se mejoró la seguridad y la privacidad del usuario con nuevos permisos mas claros. El sistema se siente más fluido aunque en algunos dispositivos antiguos puede sentirse un poco mas pesado. Hardware requerido: iPhone 8 o superior, chip A11 Bionic y 3 GB de RAM.')"></div>
+
+<div class="punto" style="top:58%; left:50%;" onclick="mostrar('iOS 17 incorporó mejoras en la comunicación como NameDrop, modo StandBy cuando el telefono esta en horizontal y mejoras en AirDrop. Tambien se optimizó el uso de bateria y se mejoró la estabilidad del sistema en general. Hardware requerido: iPhone XR, XS o superior con chip A12 Bionic y buen estado de almacenamiento.')"></div>
+
+<div class="punto" style="top:58%; left:70%;" onclick="mostrar('iOS 18 Añadió una integración mas profunda de inteligencia artificial dentro del sistema, mejoras en personalización y nuevas funciones de seguridad automatica. La experiencia es más inteligente y adaptativa segun el uso del usuario. Hardware requerido: iPhone 11 o superior con chip A13 Bionic, minimo 4 GB de RAM para un rendimiento adecuado.')"></div>
+
+<div class="punto" style="top:58%; left:88%;" onclick="mostrar('iOS 26 representa una generación avanzada con integración total de inteligencia artificial, automatización inteligente y rendimiento optimizado en tiempo real. El sistema aprende del comportamiento del usuario y ajusta recursos automaticamente para mayor eficiencia. Hardware requerido: dispositivos de ultima generación con chip A18 o superior, 8 GB de RAM y almacenamiento NVMe avanzado para mejor velocidad.')"></div>
+
+</div>
+
+<div id="info">
+Haz clic en un punto para ver la información.
+</div>
+
+<script>
+function mostrar(texto){
+    document.getElementById("info").innerText = texto;
+}
+</script>
+
+</body>
+</html>
